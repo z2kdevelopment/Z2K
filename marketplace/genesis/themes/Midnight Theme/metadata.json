@@ -1,0 +1,11 @@
+{
+  "name": "Midnight Theme",
+  "description": "What it does.",
+  "version": "1.0.0",
+  "publisher": "Z2K Development",
+  "compatibility": "Genesis 1.0 or newer",
+  "repository": "https://github.com/z2kdevelopment/Z2K",
+  "permissions": [],
+  "installation": ["Download the file", "Import it in Genesis"],
+  "versions": []
+}
