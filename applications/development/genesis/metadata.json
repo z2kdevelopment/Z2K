@@ -1,1 +1,11 @@
-
+{
+  "name": "Z2K Genesis",
+  "description": "What the app does.",
+  "status": "Available",
+  "version": "1.0.0",
+  "features": ["First feature", "Second feature"],
+  "platforms": ["Windows"],
+  "downloads": [{ "label": "Windows installer", "url": "https://example.com/setup.exe" }],
+  "docs": [{ "label": "Getting started", "url": "docs.md" }],
+  "versions": [{ "version": "1.0.0", "date": "2026-12-17", "changes": ["First release"] }]
+}
